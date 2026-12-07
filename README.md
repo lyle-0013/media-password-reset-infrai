@@ -43,3 +43,7 @@ Above is the happy path. Here is the production checklist. The details below app
 - **Media Password Reset Infrai:** By default, mail goes through a **shared** verified sender. Fine for tests. Less fine for production because the From is generic, volume is limited, and reputation is shared.
 - **Media Password Reset Infrai:** For production, verify **your own** domain: `POST /v1/email/domain/verify` with `{"domain":"mail.yourco.com"}`, add the returned **SPF / DKIM / DMARC** DNS records, then send with `from: "you@mail.yourco.com"`.
 - **Media Password Reset Infrai:** Use a dedicated subdomain and **warm it up** over a few days to protect deliverability.
+
+## Further reading
+
+- [Password Reset Email API Providers — Deliverability Within a Short Recovery Window](docs/password-reset-email-api-providers-deliverability-1il456.md)
